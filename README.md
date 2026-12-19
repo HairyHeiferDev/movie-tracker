@@ -16,9 +16,6 @@ snapshot (no git history carried over).
   runnable server yet.
 - `db/movies.sql` — database schema. The local SQLite database itself is
   not committed; recreate it from the schema.
-- `db/movies_dataset_1000.xlsx` — sample movie dataset used while
-  building the schema.
-- `images/` — logo and banner images used by the front end.
 
 ## Status
 
